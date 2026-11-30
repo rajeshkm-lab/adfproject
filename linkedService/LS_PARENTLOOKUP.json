@@ -1,0 +1,21 @@
+{
+	"name": "LS_PARENTLOOKUP",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "RAJESH\\SQLEXPRESS",
+			"database": "SqlMigration",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "rajesh",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI2NGRlOTA1ZS1hNWI0LTQxNjEtYjZhMi02NDdhNDVmM2I4YzEiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime1",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"name": "adfmigrationsonprem",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "f45961cb-e209-41ee-ae3f-99f0962676c5",
+		"tenantId": "df71491e-8451-41ca-9a18-be51b9eb4367"
+	}
+}
