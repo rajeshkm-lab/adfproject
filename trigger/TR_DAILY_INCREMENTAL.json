@@ -1,0 +1,33 @@
+{
+	"name": "TR_DAILY_INCREMENTAL",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "PARENTPIPELINE_ORCHESTRATION",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Day",
+				"interval": 1,
+				"startTime": "2026-11-30T10:30:00",
+				"endTime": "2026-12-01T12:45:00",
+				"timeZone": "India Standard Time",
+				"schedule": {
+					"minutes": [
+						35
+					],
+					"hours": [
+						11
+					]
+				}
+			}
+		}
+	}
+}
